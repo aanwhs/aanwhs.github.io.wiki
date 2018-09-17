@@ -21,13 +21,15 @@ sudo add-apt-repository ppa:bitcoin/bitcoin
 sudo apt-get install bitcoind
 
 ### Configure
+
 mkdir -p ~/.bitcoin
 
 touch ~/.bitcoin/bitcoin.conf
 
 vim ~/.bitcoin/bitcoin.conf
 
-### Insert the following lines into the bitcoin.conf, and replce with your username and password.
+### Example the bitcoin.conf
+
 rpcuser=rpcuserforbitcoin
 
 rpcpassword=rpcpasswordforbitcoin
@@ -43,6 +45,7 @@ daemon=1
 gen=0
 
 ### Start bitcoin
+
 bitcoind
 
 
@@ -62,13 +65,15 @@ sudo make
 sudo make install
 
 ### Configure
+
 mkdir -p ~/.litecoin
 
 touch ~/.litecoin/litecoin.conf
 
 vim ~/.litecoin/litecoin.conf
 
-### Insert the following lines into the bitcoin.conf, and replce with your username and password.
+### Example the litecoin.conf
+
 rpcuser=rpcuserforlitecoin
 
 rpcpassword=rpcpasswordforlitecoin
@@ -84,6 +89,7 @@ daemon=1
 gen=0
 
 ### Start litecoin
+
 cd src
 
 ./litecoind
