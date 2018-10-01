@@ -1,6 +1,5 @@
 sudo apt-get update
 
-
 sudo apt-get install git
 
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
@@ -25,31 +24,15 @@ sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-d
 
 sudo apt-get install libqt4-dev libprotobuf-dev protobuf-compiler
 
-///
-//
-//
-//
-///
+git clone http://github.com/aanwhs/activacoin
 
-sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler
-
-sudo apt-get install libqt4-dev libprotobuf-dev protobuf-compiler
-
-git clone (link of activacoin git)
-
-///
-//
-//
-//
-///
-
-cd Activaconwallet/src
+cd activacoin/src
 
 make -f makefile.unix
 
 ./activa [tab]
 
-cd /root
+cd
 
 ls -a
 
@@ -67,19 +50,11 @@ nano /.activacoin/activacoin.conf
 		sudo nano activacoin.conf
 		ls -a
 
-cd /root
+cd
 
-cd Activacoinwallet/src
+cd activacoin/src
 
 ./activacoin &
 	ls -a
 
 ./activacoin getinfo
-
-///
-//
-//
-//
-///
-
-alertnotify=echo %s | mail -s "Activacoin Node Alert" activacoin.com@gmail.com
