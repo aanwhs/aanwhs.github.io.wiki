@@ -93,3 +93,45 @@ gen=0
 cd src
 
 ./litecoind
+
+
+
+# Others
+
+### Download the deamon linux wallet file and upload it using SCP/Filezilla. 
+
+### Extract the tar file using the following command.
+
+tar -xzvf coinname.tar.gz
+
+### Install the daemon.
+
+chmod +x coinnamed
+
+sudo mv coinnamed /usr/bin/
+
+### Create the config file.
+
+mkdir $HOME/.coinname
+
+vi $HOME/.coinname/coinname.conf
+
+### Paste the following lines in steneum.conf.
+
+rpcuser=rpcuserforcoinname
+
+rpcpassword=rpcpasswordforcoinname
+
+rpcallowip=127.0.0.1
+
+rpcport=????
+
+server=1
+
+daemon=1
+
+gen=0
+
+### Start your node with the following command.
+
+coinnamed
