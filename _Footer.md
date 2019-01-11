@@ -2,6 +2,8 @@
 
 ### Aan Wasi
 
+[Gist](https://gist.github.com/aanwhs) - [GitHub Page](https://aanwhs.github.io) - [Instagram](https://www.instagram.com/aanwhs)
+
 PayPal: [paypal.me/aanwhs](https://www.paypal.me/aanwhs)
 
 Bitcoin: [1AanWHSKhWLcKDVp64jWuRmkKEtrecXaFa](https://www.blockchain.com/btc/address/1AanWHSKhWLcKDVp64jWuRmkKEtrecXaFa)
