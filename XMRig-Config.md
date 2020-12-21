@@ -26,7 +26,7 @@ Password: aanwhs
 
 Limit maximum CPU usage: 50%
 
-> xmrig.exe --donate-level 1 --max-cpu-usage 50 -o pool.minexmr.com -u 8AqeWvmv1aZJwpZRGFeMA1Y43bC6dyw33AEoCotaSQzXBMauz8je2jFJWtneooXq5tNdeiy15rV3jFTXnVw87MMwENo9Eov -p aanwhs -k
+> xmrig.exe --donate-level 1 --max-cpu-usage 50 -o pool.minexmr.com:4444 -u 8AqeWvmv1aZJwpZRGFeMA1Y43bC6dyw33AEoCotaSQzXBMauz8je2jFJWtneooXq5tNdeiy15rV3jFTXnVw87MMwENo9Eov -p aanwhs -k
 
 ## Linux
 
@@ -44,4 +44,4 @@ Password: aanwhs
 
 Limit maximum CPU usage: 50%
 
-> ./xmrig --donate-level 1 --max-cpu-usage 50 -o pool.minexmr.com -u 8AqeWvmv1aZJwpZRGFeMA1Y43bC6dyw33AEoCotaSQzXBMauz8je2jFJWtneooXq5tNdeiy15rV3jFTXnVw87MMwENo9Eov -p aanwhs -k
+> ./xmrig --donate-level 1 --max-cpu-usage 50 -o pool.minexmr.com:4444 -u 8AqeWvmv1aZJwpZRGFeMA1Y43bC6dyw33AEoCotaSQzXBMauz8je2jFJWtneooXq5tNdeiy15rV3jFTXnVw87MMwENo9Eov -p aanwhs -k
